@@ -33,6 +33,6 @@ After you download our project source code, and if you encounter the above error
 >
 > make[2]: *** 正在等待未完成的任务....
 
-I you encounter the error, you can try to give more RAM memory for you virtual machine, or docker container, and then try again after cleaning the temp spot by `clean_directory.sh`. It's recommended that the running environment has more than 8G RAM. 
+If you encounter the error, you can try to give more RAM memory for you virtual machine, or docker container, and then try again after cleaning the temp spot by `clean_directory.sh`. It's recommended that the running environment has more than 8G RAM. 
 
 ## Running Errors
