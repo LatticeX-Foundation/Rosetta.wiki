@@ -1,6 +1,5 @@
 Welcome to the Rosetta wiki!
 
-Todo...
-Under construction. Please wait for some days~ :-)
+> Under construction. More materials on the way...
 
 [**Some frequently asked questions**](https://github.com/LatticeX-Foundation/Rosetta/wiki/FAQ)
