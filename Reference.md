@@ -3,3 +3,4 @@
 3. Ga\"{e}l Guennebaud and Beno\^{i}t Jacob and others. Eigen v3, [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org), 2010.
 4. [Libevent](https://github.com/libevent/Libevent).
 5. [pybind11](https://github.com/pybind/pybind11).
+6. [spdlog](https://github.com/gabime/spdlog/).
