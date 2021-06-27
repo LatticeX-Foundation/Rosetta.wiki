@@ -36,6 +36,26 @@ After you download our project source code, and if you encounter the above error
 
 If you encounter the error, you can try to give more RAM memory for you virtual machine, or docker container, and then try again after cleaning the temp spot by `clean_directory.sh`. It's recommended that the running environment has more than 8G RAM. 
 
+* **Error with protoc**
+
+If you encounter the error related to Google ProtoBuffer, you may need to make sure the `protoc 3.7` is installed. Here we give some detailed steps for your reference.
+```bash
+# These steps are just borrowed from official doc in https://github.com/protocolbuffers/protobuf/blob/master/src/README.md
+# 1. install some depedence:
+sudo apt-get install autoconf automake libtool curl make g++ unzip
+# 2. get the protobuf 3.7 source code:
+wget https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0/protobuf-all-3.7.0.tar.gz
+# 3. install it, and note that this may takes some time:
+tar zxvf protobuf-all-3.7.0.tar.gz
+cd protobuf-3.7.0
+./configure
+make
+make check
+sudo make install
+sudo ldconfig # refresh shared library cache.
+```
+After installation, you can check by running `protoc --version`, and luckily you should get `libprotoc 3.7.0`. 
+
 ## Running Errors
 
 * **Some Party Got Stuck** 
