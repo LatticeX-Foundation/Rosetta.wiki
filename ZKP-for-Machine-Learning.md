@@ -1,0 +1,16 @@
+
+1. Clone the branch with ZKP enabled:
+> `git clone -b zkp_ml git@github.com:LatticeX-Foundation/Rosetta.git`
+
+2. Get the emp-toolkit submodule code: 
+
+> `git submodule init`
+
+> `git submodule update`
+
+3. Compile and install the library:
+
+> ./rosetta.sh compile --enable-protocol-zk
+
+> 
+
