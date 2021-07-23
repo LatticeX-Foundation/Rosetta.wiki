@@ -14,3 +14,4 @@
 
 > ./rosetta.sh install
 
+4. To run the examples, please refer to this (instruction notes)[https://github.com/LatticeX-Foundation/Rosetta/blob/zkp_ml/example/zkp_resnet/README.md].
