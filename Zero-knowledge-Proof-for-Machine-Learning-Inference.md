@@ -8,9 +8,9 @@
 
 > `git submodule update`
 
-3. Compile and install the library:
+3. Compile and install this library:
 
 > ./rosetta.sh compile --enable-protocol-zk
 
-> 
+> ./rosetta.sh install
 
