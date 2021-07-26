@@ -2,7 +2,7 @@
 1. Clone the branch with ZKP enabled:
 > `git clone -b zkp_ml git@github.com:LatticeX-Foundation/Rosetta.git`
 
-2. Get the emp-toolkit submodule code: 
+2. Get the [emp-toolkit](https://github.com/emp-toolkit) submodule codebase because we rely on its core ZKP cryptographic functionalities: 
 
 > `git submodule init`
 
