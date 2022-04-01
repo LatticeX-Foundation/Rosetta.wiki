@@ -18,4 +18,4 @@ git submodule update
 ./rosetta.sh install
 ```
 
-4. To run the examples and for more details, please refer to the [instruction notes](https://github.com/LatticeX-Foundation/Rosetta/blob/master/example/zkp_resnet/README.md).
+4. To run the examples and for more details, please refer to the [instruction notes](https://github.com/LatticeX-Foundation/Rosetta/blob/master/example/README.md#examples-zero-knowledge-proof).
